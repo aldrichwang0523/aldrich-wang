@@ -1,17 +1,22 @@
-﻿cff-version: 1.2.0
+cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
-title: "Aldrich Wang 鈥?Research Output"
+title: "Aldrich Wang - Research Output"
 abstract: "Archived research output of Aldrich Wang, with reproducible materials and citation metadata."
 authors:
   - family-names: "Wang"
     given-names: "Aldrich"
     affiliation: "University of Macau"
-version: 1.0.3
+version: 1.0.4
 date-released: "2026-11-29"
-url: "https://github.com/USERNAME/REPO"
-repository-code: "https://github.com/USERNAME/REPO"
+doi: "10.5281/zenodo.24651927"
+url: "https://github.com/aldrichwang0523/aldrich-wang"
+repository-code: "https://github.com/aldrichwang0523/aldrich-wang"
 license: MIT
 keywords:
   - economics
   - research output
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24651927"
+    description: "Concept DOI - always resolves to the latest version"
